@@ -1,8 +1,11 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+
 cv_pdf: /assets/pdf/CV_KJW_261102.pdf # path to your CV PDF file
 email: 2494402@a.ut.ac.kr # your email address
+orcid_id: 0009-0004-8159-269X
+
 #inspirehep_id: 1010907 # Inspire HEP author ID
 #rss_icon: false # comment this line to hide the RSS icon
 #scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID
