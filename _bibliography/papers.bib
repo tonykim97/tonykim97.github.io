@@ -15,7 +15,7 @@
   month             = {Oct},
   doi               = {10.5762/KAIS.2026.27.12},
   url               = {https://www.kais99.org},
-  html              = {},
+  html              = {https://www.dbpia.co.kr/journal/publicationDetail?publicationId=PLCT00007282},
   selected          = {false}
 }
 
@@ -41,7 +41,7 @@
   abbr              = {KSR},
   title             = {철도역사 보도블럭 인식을 위한 딥러닝 알고리즘 연구},
   author            = {Lee, Jongbum and Yun, Sungjun and Kim, Jeongwon and Lee, Seungmin and Lee*, Heesung},
-  booktitle         = {Proceedings of the KSR Conference},
+  booktitle         = {2026 Autumn Conference of the Korean Society for Railway},
   year              = {2026},
   month             = {Oct},
   url               = {https://railway.or.kr},
@@ -54,7 +54,7 @@
   title             = {Automated Product Counting System Based on Deep Learning Image Segmentation},
   author            = {Kim, Jeongwon and Lee, Seungmin and Lee, Jongbum and Yun, Sungjun and Lee*, Heesung},
   abstract          = {일부 유리 생산 공장에서는 컨베이어 벨트를 통해 이동하는 유리 제품의 개수와 종류를 작업자가 육안으로 확인하여 수기로 기록하고 있어 기록 오류와 작업 효율 저하 문제가 발생할 수 있다. 본 연구에서는 이러한 문제를 해결하기 위해 딥러닝 기반 영상 인식 기술을 활용한 생산품 자동 계수 시스템을 제안한다. 유리 제품 검출을 위해 경량화 된 객체 검출 모델을 적용하고, 영상 내에 가상의 기준선을 설정하여 객체가 해당 기준선을 통과할 때마다 제품의 크기를 측정하고 자동으로 크기별로 계수하는 방식을 이용한다. 제안한 방법은 생산품 계수 정확도를 향상시킬 수 있으며, 향후 철도 산업의 부품 관리 및 공정 모니터링 분야에도 활용될 수 있을 것으로 기대된다.},
-  booktitle         = {Proceedings of the KSR Conference},
+  booktitle         = {2026 Autumn Conference of the Korean Society for Railway},
   year              = {2026},
   month             = {Oct},
   url               = {https://railway.or.kr},
@@ -74,11 +74,22 @@
   selected          = {true}
 }
 
-@inproceedings{lee20260ipiu,
+@inproceedings{lee20262ipiu,
   abbr              = {IPIU},
-  preview           = {lee20260ipiu_preview.png},
-  title             = {Tempered Glass Detection and Tracking Algorithm Using Image Data},
-  author            = {Lee, Seungmin and Kim, Jeongwon and Lee*, Heesung},
+  title             = {대형 비전-언어 모델을 이용한 zero-shot 선로 분석 알고리즘},
+  author            = {Lee, Seungmin and Kim, Jeongwon and Hong, Seongjun and Lee*, Heesung},
+  abstract          = {본 논문에서는 대형 비전-언어 모델(Large Vision-Language Model, VLM)을 활용하여 철도 주행 영상으로부터 선로의 방향을 zero-shot 방식으로 분석하는 알고리즘을 제안한다. 기존 철도 선로 인식 연구는 합성곱 신경망(CNN) 기반의 지도학습 접근법에 의존하여 대규모 라벨링 데이터와 복잡한 학습 과정이 요구되는 한계가 있었다. 이에 본 연구는 사전 학습된 VLM의 시각적 추론 능력과 언어적 지식을 활용하여, 별도의 추가 학습 없이 선로의 기하학적 특성을 분석하고 방향과 현재 상태를 판별하는 방법을 제시한다.},
+  booktitle         = {38th Workshop on Image Processing and Image Understanding},
+  year              = {2026},
+  month             = {Feb},
+  url               = {https://ipiu.or.kr},
+  selected          = {false}
+}
+
+@inproceedings{lee20261ipiu,
+  abbr              = {IPIU},
+  title             = {영상 데이터를 이용한 강화유리 검출 및 추적 알고리즘},
+  author            = {Lee, Seungmin and Kim, Jeongwon and Kim, Taeyun and Lee, Hwiwon and Lee*, Heesung},
   abstract          = {본 연구는 영상 데이터를 이용한 강화유리의 검출 및 추적 알고리즘을 제시한다. 강화유리 생산 공정에서 촬영된 유리 영상은 투명성과 반사 특성으로 인해 기존 Semantic Segmentation 기반 유리 검출 기법의 적용에 제약이 있다. 이를 고려하여 다양한 영상 전처리를 수행하고, YOLO 기반 Object Detection 모델을 적용하였다. 강화유리의 이동은 컨베이어 벨트의 등속 운동을 가정하여 Kalman Filter를 이용해 추적하였다. 제안한 알고리즘은 실제 강화유리 생산 라인에서 취득한 영상 데이터를 대상으로 적용하였다.},
   booktitle         = {38th Workshop on Image Processing and Image Understanding},
   year              = {2026},
@@ -109,16 +120,16 @@
   year              = {2025},
   month             = {Nov},
   url               = {https://kiis.or.kr},
-  selected          = {true}
+  selected          = {false}
 }
 
 @inproceedings{kim20252ksr,
   abbr              = {KSR},
   preview           = {kim20252ksr_preview.png},
-  title             = {Deep Learning‑based Railroad Track Detection Image Segmentation Algorithm},
+  title             = {딥러닝 기반 영상 분할을 이용한 선로 검출 알고리즘},
   author            = {Kim, Jeongwon and Lee, Seungmin and Lee*, Heesung},
   abstract          = {사전 학습된 모델을 새로운 데이터셋에서 활용하는 기존의 방법은 모델 가중치들을 미세조정하여 학습하는 방법이다. 하지만 특수한 도메인의 데이터 셋 학습이나 대규모 모델의 하위 계층의 수정이 필요한 작업에서 미세조정 방법은 효율적이지 않으며, 이를 극복하기 위한 새로운 접근 방식은 가중치를 동결시킨 모델을 활용하는 것이다. 본 연구에서는 대규모 데이터 셋으로 사전 학습된 영상 분할 모델들을 이용하여 선로를 분할하는 연구를 진행한다. 이를 통해 사전 학습된 모델들의 유용성과 철도 시스템에서의 활용 가능성에 대해 연구하고 이러한 모델들의 실제 적용 가능성에 대해서도 탐구하였다.},
-  booktitle         = {Proceedings of the KSR Conference},
+  booktitle         = {2025 Autumn Conference of the Korean Society for Railway},
   year              = {2025},
   month             = {Oct},
   url               = {https://railway.or.kr},
@@ -130,7 +141,7 @@
   abbr              = {KSR},
   title             = {오토인코더 기반의 배터리팩 용접 불량 검출 시스템},
   author            = {Lee, Seungmin and Kim, Jeongwon and Lee, Heesung and Kim*, Beomseong},
-  booktitle         = {Proceedings of the KSR Conference},
+  booktitle         = {2025 Autumn Conference of the Korean Society for Railway},
   year              = {2025},
   month             = {Oct},
   url               = {https://railway.or.kr},
